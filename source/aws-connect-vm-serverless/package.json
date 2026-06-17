@@ -18,13 +18,13 @@
         "minimist": "^1.2.6",
         "node-fetch": "^2.6.0",
         "node-jose": "^2.1.1",
-        "nodemailer": "^6.3.1",
+        "nodemailer": "^9.0.0",
         "request": "^2.88.2",
         "request-promise": "4.2.4",
         "source-map-support": "^0.5.16",
         "utf8": "^3.0.0",
-        "uuid": "^3.4.0",
-        "xml2js": "^0.4.22"
+        "uuid": "^14.0.0",
+        "xml2js": "^0.6.2"
     },
     "devDependencies": {
         "@babel/core": "^7.8.7",
